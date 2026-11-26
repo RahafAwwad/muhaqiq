@@ -1,6 +1,3 @@
-# Publishes web/ to GitHub Pages on every push to main.
-# One-time: repo Settings → Pages → Source: "GitHub Actions".
-# Docs: https://docs.github.com/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
 name: website
 on:
   push: { branches: [main], paths: ["web/**", ".github/workflows/pages.yml"] }
